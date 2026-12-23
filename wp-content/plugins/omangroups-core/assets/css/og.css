@@ -202,6 +202,8 @@ html.lenis, html.lenis body { height: auto; }
 .og-menu-open .og-burger span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
 .og-drawer { position: fixed; inset: var(--og-hh) 0 0 0; background: #0B1324; clip-path: circle(0 at calc(100% - 50px) 0); transition: clip-path .8s var(--og-ease); overflow-y: auto; }
 .og-menu-open .og-drawer { clip-path: circle(150% at calc(100% - 50px) 0); }
+/* backdrop-filter/transform on the header would trap the fixed drawer inside the header box */
+.og-header.og-menu-open { backdrop-filter: none; -webkit-backdrop-filter: none; transform: none; background: #0B1324; }
 .og-drawer__in { padding: 30px 24px 60px; display: flex; flex-direction: column; gap: 40px; min-height: 100%; }
 .og-drawer__nav ul { list-style: none; margin: 0; padding: 0; }
 .og-drawer__nav .og-nav__list { display: block; }
