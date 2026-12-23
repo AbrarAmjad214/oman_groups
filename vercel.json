@@ -1,0 +1,20 @@
+{
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/private-transfers/", "destination": "/services/private-transfers/", "permanent": true },
+    { "source": "/private-chauffeur/", "destination": "/services/private-chauffeur/", "permanent": true },
+    { "source": "/tours-sightseeing/", "destination": "/services/tours-sightseeing/", "permanent": true },
+    { "source": "/car-rental/", "destination": "/services/car-rental/", "permanent": true },
+    { "source": "/fleet/:car/", "destination": "/cars/:car/", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/wp-content/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }]
+    },
+    {
+      "source": "/wp-includes/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }]
+    }
+  ]
+}
